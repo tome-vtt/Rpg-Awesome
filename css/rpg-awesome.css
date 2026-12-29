@@ -2633,4 +2633,21 @@
 .ra-disadvantage:before {
   content: "\eb73";
 }
+
+.ra-armor:before,
+.ra-plate-armor:before {
+  content: "\eb74";
+}
+
+.ra-chainmail:before {
+  content: "\eb75";
+}
+
+.ra-ringmail:before {
+  content: "\eb76";
+}
+
+.ra-scalemail:before {
+  content: "\eb77";
+}
 /*# sourceMappingURL=rpg-awesome.css.map */

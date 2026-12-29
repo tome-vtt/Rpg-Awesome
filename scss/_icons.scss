@@ -2444,3 +2444,20 @@
 .#{$ra-css-prefix}-disadvantage:before {
   content: $ra-var-icon-disadvantage;
 }
+
+.#{$ra-css-prefix}-armor:before,
+.#{$ra-css-prefix}-plate-armor:before {
+  content: $ra-var-icon-plate-armor;
+}
+
+.#{$ra-css-prefix}-chainmail:before {
+  content: $ra-var-icon-chainmail;
+}
+
+.#{$ra-css-prefix}-ringmail:before {
+  content: $ra-var-icon-ringmail;
+}
+
+.#{$ra-css-prefix}-scalemail:before {
+  content: $ra-var-icon-scalemail;
+}
