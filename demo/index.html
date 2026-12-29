@@ -1,34 +1,93 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="../css/rpg-awesome.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RPG Awesome · Tome edition</title>
+<link rel="stylesheet" href="../css/rpg-awesome.css">
+<style>
+@font-face{font-family:Original;src:url(original.woff) format("woff")}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#1a191a;--ground:#131314;--ink:#f3ecdd;--muted:#bbb7b0;--rule:#393637;--gold:#edc587;--active:#393025;--size:32px}
+body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+body.light{color-scheme:light;--ground:#f3f0e9;--paper:#fdfbf7;--ink:#251e18;--rule:#d9cfc0;--gold:#754311;--muted:#665c53;--active:#f7e3c2}
+main{max-width:1440px;padding:0 clamp(14px,4vw,56px) 48px;margin:auto}
+header{padding:32px 0 24px;display:flex;align-items:center;gap:24px;justify-content:space-between}
+small{display:block;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-size:11px;font-weight:700}
+h1{font:normal clamp(32px,4vw,54px)/1 Georgia,serif;margin:9px 0 0;letter-spacing:-.045em}
+p{margin:8px 0 0;color:var(--muted)}
+header .dice{display:flex;align-items:center;gap:clamp(8px,1.4vw,22px);font-size:clamp(24px,3vw,40px);color:var(--gold)}
+header .dice i:last-child {font-size:1.3em}
+nav{position:sticky;top:0;z-index:2;background:var(--ground);border-block:1px solid var(--rule);padding:12px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,select,input{font:inherit;color:inherit;border:1px solid var(--rule);background:var(--paper);padding:9px 13px;min-height:42px;border-radius:6px;cursor:pointer}
+input{width:185px;cursor:text}input::placeholder{color:var(--muted)}
+button:hover,select:hover,input:hover{border-color:var(--gold)}
+button[aria-pressed=true]{color:var(--gold);background:var(--active);border-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.filters{display:flex;flex-wrap:wrap;gap:4px;margin-right:auto}
+.filters button{font-size:14px;border-color:transparent;background:transparent;padding:8px 12px;color:var(--muted)}
+.filters button[aria-pressed=true]{background:var(--active);color:var(--gold)}
+#status{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0;font-size:14px;color:var(--muted)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(156px,100%),1fr));gap:8px}
+.tile{padding:14px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:var(--paper);border:1px solid var(--rule);border-radius:7px;min-height:116px;min-width:0}
+.tile:hover{border-color:var(--gold)}
+.pair{display:flex;align-items:center;justify-content:center;gap:14px;min-height:52px;font-size:var(--size)}
+.pair i{display:block;line-height:1;min-width:1em;text-align:center}
+.pair .before{font:normal 1em/1 Original;color:var(--muted)}
+.pair .after{color:var(--ink)}
+.name{font:12px/1.3 ui-monospace,Consolas,monospace;color:var(--muted);text-align:center;overflow-wrap:anywhere;user-select:all}
+section{margin:28px 0 12px;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:16px 22px}
+#strip{display:grid;grid-template-columns:42px repeat(7,1fr);gap:14px 4px;place-items:center;font-size:13px;color:var(--muted)}
+#strip i{color:var(--ink)}
+[hidden]{display:none!important}
+@media(max-width:780px){header{padding:20px 0 16px}header .dice{display:none}nav{position:static;gap:6px}.filters{width:100%}.filters button{padding:7px 9px}input{min-width:120px;flex:1}#grid{grid-template-columns:repeat(auto-fill,minmax(139px,1fr))}section{padding:12px 6px}#strip{grid-template-columns:28px repeat(7,1fr);gap:14px 1px;font-size:11px}#status{flex-wrap:wrap}}
+@media(max-width:420px){#strip i{font-size:min(8vw,var(--s))!important}#strip .large{display:none}.filters button{font-size:13px;padding:6px}button,select{padding:8px}#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pair{gap:6px}.pair i{font-size:min(var(--size),14vw)!important}}
+</style>
 </head>
 <body>
-  <div>
-    <span class="ra-stack ra-lg">
-      <i class="ra ra-aura ra-stack-2x"></i>
-      <i class="ra ra-aware ra-stack-1x"></i>
-    </span>
-  </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-aura"></i> ra-aura </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-aware"></i> ra-aware </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-double-team"></i> ra-double-team </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-falling"></i> ra-falling </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-monster-skull"></i> ra-monster-skull </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-muscle-fat"></i> ra-muscle-fat </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-muscle-up"></i> ra-muscle-up </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player"></i> ra-player </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-despair"></i> ra-player-despair </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-dodge"></i> ra-player-dodge </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-king"></i> ra-player-king </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-lift"></i> ra-player-lift </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-pain"></i> ra-player-pain </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-pyromaniac"></i> ra-player-pyromaniac </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-shot"></i> ra-player-shot </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-teleport"></i> ra-player-teleport </div>
-  <div class="ra-hover col-md-3 col-sm-4"><i class="ra ra-player-thunder-struck"></i> ra-player-thunder-struck </div>
-</body>
-</html>
+<main>
+<header><div><small>Tome VTT &nbsp; / &nbsp; Icon review</small><h1>RPG Awesome</h1>
+<p id="summary"></p></div><div class="dice" aria-hidden="true"></div></header>
+<nav aria-label="Icon review"><div class="filters"></div>
+<input type="search" placeholder="Find an icon" aria-label="Search icons">
+<select aria-label="Icon size in pixels"><option>16</option><option>20</option><option>24</option><option selected>32</option><option>40</option><option>48</option></select>
+<button id="compare" aria-pressed="true">Compare</button><button id="light" aria-pressed="false">Light</button>
+</nav>
+<section hidden aria-label="Dice at actual sizes"><div id="strip"></div></section>
+<div id="status"><span id="count" aria-live="polite"></span><span id="legend"></span></div>
+<div id="grid"></div>
+</main>
+<script src="icons.js"></script>
+<script>
+const $=s=>document.querySelector(s),dice=['d4','d6','d8','d10','d12','d20','d100'];
+const sorted=window.icons.slice().sort((a,b)=>a.name.localeCompare(b.name,'en',{numeric:true}));
+const existing=i=>['Cleaned','Redrawn'].includes(i.group);
+const groups={'New':i=>!existing(i),'Dice':i=>i.group==='Dice','Fantasy':i=>i.group==='Fantasy','Interface':i=>i.group==='Interface','Redrawn':i=>i.group==='Redrawn','Cleaned':i=>i.group==='Cleaned','All':()=>true};
+let category=Object.keys(groups).find(k=>k.toLowerCase()===location.hash.slice(1))||'Dice';
+const icon=n=>'<i aria-hidden="true" class="after ra ra-'+n+'"></i>';
+$('.dice').innerHTML=dice.slice(0,6).map(icon).join('');
+$('#summary').textContent=sorted.length+' glyphs  ·  '+sorted.filter(existing).length+' updated  ·  '+sorted.filter(groups.New).length+' new';
+$('#strip').innerHTML='<span>Size</span>'+dice.map(d=>'<span>'+d.toUpperCase()+'</span>').join('')+[16,20,24,32].map(s=>'<span class="'+(s===32?'large':'')+'">'+s+'</span>'+dice.map(d=>'<i style="font-size:'+s+'px;--s:'+s+'px" class="ra ra-'+d+(s===32?' large':'')+'" aria-hidden="true"></i>').join('')).join('');
+for(const name of Object.keys(groups)){
+ const b=document.createElement('button');b.textContent=name;
+ b.onclick=()=>{category=name;$('input').value='';location.hash=name.toLowerCase();render()};
+ $('.filters').append(b);
+}
+function render(){
+ const term=$('input').value.toLowerCase().trim().replace(/^ra-/,'').replaceAll(' ','-');
+ const list=sorted.filter(i=>(term||groups[category](i))&&[i.name,...i.aliases].some(n=>n.includes(term)));
+ const compare=$('#compare').ariaPressed==='true';
+ document.querySelectorAll('.filters button').forEach(b=>b.ariaPressed=String(b.textContent===(term?'All':category)));
+ $('#compare').hidden=!list.some(existing);
+ $('section').hidden=category!=='Dice'||!!term;
+ $('#count').textContent=(list.length===1?'1 icon':list.length+' icons')+' at '+$('select').value+' px';
+ $('#legend').textContent=compare&&list.some(existing)?'Left · original     /     Right · current':'Select a class name to highlight it';
+ $('#grid').innerHTML=list.map(i=>'<div class="tile" title="U+'+i.code.toUpperCase()+' · '+i.group+'"><div class="pair">'+(compare&&existing(i)?'<i class="before" aria-hidden="true">&#x'+i.code+';</i>':'')+icon(i.name)+'</div><span class="name">ra-'+i.name+'</span></div>').join('');
+}
+$('select').onchange=()=>{document.documentElement.style.setProperty('--size',$('select').value+'px');render()};
+$('input').oninput=render;
+for(const id of ['compare','light'])$('#'+id).onclick=e=>{const b=e.currentTarget;b.ariaPressed=String(b.ariaPressed!=='true');document.body.classList.toggle('light',$('#light').ariaPressed==='true');render()};
+window.onhashchange=()=>{category=Object.keys(groups).find(k=>k.toLowerCase()===location.hash.slice(1))||'Dice';render()};
+render();
+</script>
+</body></html>

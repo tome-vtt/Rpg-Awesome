@@ -1,71 +1,48 @@
-# [RPG Awesome](http://nagoshiashumari.github.io/Rpg-Awesome/)
-### A fantasy themed font and CSS toolkit.
+# RPG Awesome · Tome edition
 
-RPG Awesome is a suite of 495 pictographic, rpg and fantasy themes icons for easy scalable vector graphics on websites, created and maintained by [Daniela Howe](https://github.com/nagoshiashumari) and [Ivan Montiel](http://github.com/idmontie).
+Open [the local icon review](demo/index.html) in a browser. Choose **Redrawn** or **Cleaned** to compare the original font on the left with the new shapes on the right. **Dice** shows the seven polyhedral dice at common sizes. The review uses local files and includes an unmodified copy of the original WOFF for comparison.
 
-Super shoutout to [Game Icons](https://game-icons.net/) for providing a library of SVG icons that we used to create this project 🎉.
+The 650 glyphs include all 495 original character codes and 155 new ones. All 496 original CSS names still work. This review does not publish an npm release.
 
-## Installation
+## Use a glyph
 
-### Bower
+Keep the `fonts` and `css` folders together. Give the button an accessible name and hide the decorative glyph from screen readers.
 
-```
-bower install rpg-awesome
-```
-
-### NPM
-
-```
-npm add --save rpg-awesome
+```html
+<link rel="stylesheet" href="css/rpg-awesome.min.css">
+<button aria-label="Roll a d20"><i class="ra ra-d20" aria-hidden="true"></i></button>
 ```
 
-Then in your code, you can use rpg-awesome by pathing to it:
+Use `ra-d4`, `ra-d6`, `ra-d8`, `ra-d10`, `ra-d12`, `ra-d20` and `ra-d100` for the seven Tabletop Gaming Icons dice. Retain text labels at small sizes, especially for D10 and D100.
 
-```
-./node_modules/rpg-awesome/css/rpg-awesome.min.css
-```
+Use `ra-plate-armor` or its alias `ra-armor` for plate armor.
 
-If you are using Sass, you can import it directly:
+## Fantasy icons
 
-```
-@import "node_modules/rpg-awesome/scss/rpg-awesome";
-```
+Choose [Fantasy](demo/index.html#fantasy) to review the 26 new icons. Use the `ra-` prefix with each name.
 
-### Meteor
+- **Map markers** `camp`, `dungeon`, `tavern`, `portal`, `shrine`, `village`, `cave`
+- **Magic** `psychic`, `healing`, `summoning`, `arcane`
+- **Weapons** `bow`, `spear`
+- **Classes** `mage`, `bard`, `druid`, `ranger`, `paladin`
+- **Conditions** `poisoned`, `stunned`, `blessed`, `frightened`, `blinded`
+- **Inventory** `backpack`, `chest`, `ring`
 
-```
-meteor add rpg-awesome
-```
+## Interface icons
 
-## Developing
+The 12 interface icons occupy U+EB8F through U+EB9A. Use the `ra-` prefix with each name.
 
-This project uses NPM and Grunt to compile SCSS into CSS usable by browsers.
-The project also requires for you to have Ruby installed:
+- Account, sound and history — `camera`, `volume`, `volume-off`, `history`
+- Equipment and drawing — `horse`, `pencil`
+- Character and combat — `attributes`, `critical-hit`
+- Pathfinder actions — `pf2-action`, `pf2-action-outline`, `pf2-reaction`, `pf2-reaction-outline`
 
-```sh
-npm install
-gem update --system && gem install scss-lint
-grunt
-```
+Repeat the action mark for two or three actions. Use its outline for free or spent actions. Use the reaction outline for a spent reaction. Give each control a label that identifies its state.
 
-## Generating and Adding New Icons
+Open [Interface](demo/index.html#interface) to compare the 12 icons at different sizes.
 
-We have split up the generation process of the `/fonts` directory to
-[this repo](https://github.com/nagoshiashumari/rpg-awesome-raw).
+## Build and verify
 
-Any new icons will need to be added to that repo first. Then follow the steps located in that repo's documentation for generating new `.eot`, `.svg`, `.ttf`, and `.woff` files.
+Edit the SVG and registry in the sibling artwork checkout at `../rpg-awesome-raw/README.md`. Follow its build instructions to generate the fonts, Sass, CSS and review catalogue. The package now includes WOFF2. Keep `demo/original.woff` fixed for comparison.
 
-Note that when adding new icons to the font files, you will need to update the `scss/_variables.scss` file with all of the new offsets.
-
-The `gh-pages` branch of this repo should also be updated to add the
-new icon to the web docs.
-
-## License
-- The Rpg Awesome font is licensed under the SIL OFL 1.1:
-  - http://scripts.sil.org/OFL
-- Rpg Awesome CSS and SASS files are licensed under the MIT License:
-  - http://opensource.org/licenses/mit-license.html
-- The Rpg Awesome documentation is licensed under the CC BY 3.0 License:
-  - http://creativecommons.org/licenses/by/3.0/
-- Attribution is appreciated but not required
-- Full details: https://github.com/nagoshiashumari/Rpg-Awesome/blob/master/LICENSE.md
+[Original toolkit](https://github.com/nagoshiashumari/Rpg-Awesome/tree/b7c987d) · [Credits](NOTICES.md) · [Licence](LICENSE.md)
