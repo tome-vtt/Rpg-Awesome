@@ -2,7 +2,7 @@
 
 Open [the local icon review](demo/index.html) in a browser. Choose **Redrawn** or **Cleaned** to compare the original font on the left with the new shapes on the right. **Dice** shows the seven polyhedral dice at common sizes. The review uses local files and includes an unmodified copy of the original WOFF for comparison.
 
-The 612 glyphs include all 495 original character codes and 117 new ones. All 496 original CSS names still work. This review does not publish an npm release.
+The 638 glyphs include all 495 original character codes and 143 new ones. All 496 original CSS names still work. This review does not publish an npm release.
 
 ## Use a glyph
 
@@ -16,6 +16,17 @@ Keep the `fonts` and `css` folders together. Give the button an accessible name 
 Use `ra-d4`, `ra-d6`, `ra-d8`, `ra-d10`, `ra-d12`, `ra-d20` and `ra-d100` for the seven Tabletop Gaming Icons dice. Retain text labels at small sizes, especially for D10 and D100.
 
 Use `ra-plate-armor` or its alias `ra-armor` for plate armor.
+
+## Fantasy icons
+
+Choose [Fantasy](demo/index.html#fantasy) to review the 26 new icons. Use the `ra-` prefix with each name.
+
+- **Map markers** `camp`, `dungeon`, `tavern`, `portal`, `shrine`, `village`, `cave`
+- **Magic** `psychic`, `healing`, `summoning`, `arcane`
+- **Weapons** `bow`, `spear`
+- **Classes** `mage`, `bard`, `druid`, `ranger`, `paladin`
+- **Conditions** `poisoned`, `stunned`, `blessed`, `frightened`, `blinded`
+- **Inventory** `backpack`, `chest`, `ring`
 
 ## Build and verify
 
