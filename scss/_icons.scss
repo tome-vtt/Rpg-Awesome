@@ -2553,3 +2553,51 @@
 .#{$ra-css-prefix}-ring:before {
   content: $ra-var-icon-ring;
 }
+
+.#{$ra-css-prefix}-camera:before {
+  content: $ra-var-icon-camera;
+}
+
+.#{$ra-css-prefix}-volume:before {
+  content: $ra-var-icon-volume;
+}
+
+.#{$ra-css-prefix}-volume-off:before {
+  content: $ra-var-icon-volume-off;
+}
+
+.#{$ra-css-prefix}-history:before {
+  content: $ra-var-icon-history;
+}
+
+.#{$ra-css-prefix}-horse:before {
+  content: $ra-var-icon-horse;
+}
+
+.#{$ra-css-prefix}-pf2-action:before {
+  content: $ra-var-icon-pf2-action;
+}
+
+.#{$ra-css-prefix}-pf2-action-outline:before {
+  content: $ra-var-icon-pf2-action-outline;
+}
+
+.#{$ra-css-prefix}-pf2-reaction:before {
+  content: $ra-var-icon-pf2-reaction;
+}
+
+.#{$ra-css-prefix}-pf2-reaction-outline:before {
+  content: $ra-var-icon-pf2-reaction-outline;
+}
+
+.#{$ra-css-prefix}-pencil:before {
+  content: $ra-var-icon-pencil;
+}
+
+.#{$ra-css-prefix}-critical-hit:before {
+  content: $ra-var-icon-critical-hit;
+}
+
+.#{$ra-css-prefix}-attributes:before {
+  content: $ra-var-icon-attributes;
+}

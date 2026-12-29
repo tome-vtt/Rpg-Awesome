@@ -7,8 +7,8 @@
  * -------------------------- */
 @font-face {
   font-family: "RPGAwesome";
-  src: url("../fonts/rpgawesome-webfont.eot?v=0.3.0-tome.2");
-  src: url("../fonts/rpgawesome-webfont.eot?#iefix&v=0.3.0-tome.2") format("embedded-opentype"), url("../fonts/rpgawesome-webfont.woff2?v=0.3.0-tome.2") format("woff2"), url("../fonts/rpgawesome-webfont.woff?v=0.3.0-tome.2") format("woff"), url("../fonts/rpgawesome-webfont.ttf?v=0.3.0-tome.2") format("truetype"), url("../fonts/rpgawesome-webfont.svg?v=0.3.0-tome.2#rpg-awesome") format("svg");
+  src: url("../fonts/rpgawesome-webfont.eot?v=0.3.0-tome.3");
+  src: url("../fonts/rpgawesome-webfont.eot?#iefix&v=0.3.0-tome.3") format("embedded-opentype"), url("../fonts/rpgawesome-webfont.woff2?v=0.3.0-tome.3") format("woff2"), url("../fonts/rpgawesome-webfont.woff?v=0.3.0-tome.3") format("woff"), url("../fonts/rpgawesome-webfont.ttf?v=0.3.0-tome.3") format("truetype"), url("../fonts/rpgawesome-webfont.svg?v=0.3.0-tome.3#rpg-awesome") format("svg");
   font-weight: normal;
   font-style: normal;
 }
@@ -2741,5 +2741,53 @@
 
 .ra-ring:before {
   content: "\eb8e";
+}
+
+.ra-camera:before {
+  content: "\eb8f";
+}
+
+.ra-volume:before {
+  content: "\eb90";
+}
+
+.ra-volume-off:before {
+  content: "\eb91";
+}
+
+.ra-history:before {
+  content: "\eb92";
+}
+
+.ra-horse:before {
+  content: "\eb93";
+}
+
+.ra-pf2-action:before {
+  content: "\eb94";
+}
+
+.ra-pf2-action-outline:before {
+  content: "\eb95";
+}
+
+.ra-pf2-reaction:before {
+  content: "\eb96";
+}
+
+.ra-pf2-reaction-outline:before {
+  content: "\eb97";
+}
+
+.ra-pencil:before {
+  content: "\eb98";
+}
+
+.ra-critical-hit:before {
+  content: "\eb99";
+}
+
+.ra-attributes:before {
+  content: "\eb9a";
 }
 /*# sourceMappingURL=rpg-awesome.css.map */

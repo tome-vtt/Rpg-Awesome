@@ -62,7 +62,7 @@ section{margin:28px 0 12px;background:var(--paper);border:1px solid var(--rule);
 const $=s=>document.querySelector(s),dice=['d4','d6','d8','d10','d12','d20','d100'];
 const sorted=window.icons.slice().sort((a,b)=>a.name.localeCompare(b.name,'en',{numeric:true}));
 const existing=i=>['Cleaned','Redrawn'].includes(i.group);
-const groups={'New':i=>!existing(i),'Dice':i=>i.group==='Dice','Fantasy':i=>i.group==='Fantasy','Redrawn':i=>i.group==='Redrawn','Cleaned':i=>i.group==='Cleaned','All':()=>true};
+const groups={'New':i=>!existing(i),'Dice':i=>i.group==='Dice','Fantasy':i=>i.group==='Fantasy','Interface':i=>i.group==='Interface','Redrawn':i=>i.group==='Redrawn','Cleaned':i=>i.group==='Cleaned','All':()=>true};
 let category=Object.keys(groups).find(k=>k.toLowerCase()===location.hash.slice(1))||'Dice';
 const icon=n=>'<i aria-hidden="true" class="after ra ra-'+n+'"></i>';
 $('.dice').innerHTML=dice.slice(0,6).map(icon).join('');

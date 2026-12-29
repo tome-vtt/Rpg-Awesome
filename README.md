@@ -2,7 +2,7 @@
 
 Open [the local icon review](demo/index.html) in a browser. Choose **Redrawn** or **Cleaned** to compare the original font on the left with the new shapes on the right. **Dice** shows the seven polyhedral dice at common sizes. The review uses local files and includes an unmodified copy of the original WOFF for comparison.
 
-The 638 glyphs include all 495 original character codes and 143 new ones. All 496 original CSS names still work. This review does not publish an npm release.
+The 650 glyphs include all 495 original character codes and 155 new ones. All 496 original CSS names still work. This review does not publish an npm release.
 
 ## Use a glyph
 
@@ -27,6 +27,19 @@ Choose [Fantasy](demo/index.html#fantasy) to review the 26 new icons. Use the `r
 - **Classes** `mage`, `bard`, `druid`, `ranger`, `paladin`
 - **Conditions** `poisoned`, `stunned`, `blessed`, `frightened`, `blinded`
 - **Inventory** `backpack`, `chest`, `ring`
+
+## Interface icons
+
+The 12 interface icons occupy U+EB8F through U+EB9A. Use the `ra-` prefix with each name.
+
+- Account, sound and history — `camera`, `volume`, `volume-off`, `history`
+- Equipment and drawing — `horse`, `pencil`
+- Character and combat — `attributes`, `critical-hit`
+- Pathfinder actions — `pf2-action`, `pf2-action-outline`, `pf2-reaction`, `pf2-reaction-outline`
+
+Repeat the action mark for two or three actions. Use its outline for free or spent actions. Use the reaction outline for a spent reaction. Give each control a label that identifies its state.
+
+Open [Interface](demo/index.html#interface) to compare the 12 icons at different sizes.
 
 ## Build and verify
 
